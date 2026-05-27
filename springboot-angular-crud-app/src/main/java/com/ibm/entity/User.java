@@ -24,7 +24,7 @@ public class User {
     @Email(message = "Invalid email format")
     private String email;
 
-    @NotBlank(message = "Password is required")
+    @NotBlank(message = "Password is required/mandatory")
     private String password;
     
 
